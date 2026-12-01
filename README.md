@@ -8,9 +8,9 @@ The notebooks include code, visualizations, saved execution outputs, and explana
 
 | Assignment | Dataset / Approach | Jupyter Notebook | YouTube Walkthrough |
 | --- | --- | --- | --- |
-| **Part 1-A** | Residential EV charging (tabular data) | [EV Charging EDA](CMPE255_EDA_Part1A_EV_EDA.ipynb) | [Watch Part 1-A](https://youtu.be/NdO99vvioiU) |
-| **Part 1-B** | Beijing multi-site air quality (time-series data) | [Air Quality EDA](CMPE255_EDA_Part1B_AirQuality.ipynb) | [Watch Part 1-B](https://youtu.be/Xb8j1E30irE) |
-| **Part 2** | Bakehouse data analyzed with Databricks Genie Code | [Agentic EDA](CMPE255_Part2_Agentic_EDA.ipynb) | [Watch Part 2](https://youtu.be/-wS4xAjLMEc) |
+| **Part 1-A** | Residential EV charging (tabular data) | [EV Charging EDA](Part1/CMPE255_EDA_Part1A_EV_EDA.ipynb) | [Watch Part 1-A](https://youtu.be/NdO99vvioiU) |
+| **Part 1-B** | Beijing multi-site air quality (time-series data) | [Air Quality EDA](Part1/CMPE255_EDA_Part1B_AirQuality.ipynb) | [Watch Part 1-B](https://youtu.be/Xb8j1E30irE) |
+| **Part 2** | Bakehouse data analyzed with Databricks Genie Code | [Agentic EDA](Part2/CMPE255_Part2_Agentic_EDA.ipynb) | [Watch Part 2](https://youtu.be/-wS4xAjLMEc) |
 
 ## Part 1-A: Residential EV Charging
 
@@ -58,7 +58,7 @@ The exported Part 2 notebook documents the agentic workflow. Its code uses the D
 
 1. Open each `.ipynb` file directly on GitHub to review the code, outputs, and explanations.
 2. Use the YouTube links above for narrated walkthroughs of the analysis and user journey.
-3. To rerun Part 1-A or Part 1-B in Google Colab, provide the corresponding original Kaggle dataset ZIP when the notebook requests it, and follow the environment/setup cells.
+3. To rerun Part 1-A or Part 1-B in Google Colab, use the dataset ZIP files included in `Part1/` and upload the matching ZIP when the notebook requests it. Follow the environment/setup cells. The EV charging dataset is [`archive.zip`](Part1/archive.zip); the air quality dataset is [`Beijing Multisite air Quality data.csv.zip`](Part1/Beijing%20Multisite%20air%20Quality%20data.csv.zip).
 4. To rerun Part 2, use a Databricks environment with access to `samples.bakehouse` and compatible Spark compute.
 
 **Note:** The notebooks contain saved results from the original execution environments. Fresh execution can require the relevant data files, library versions, and compute environment.
